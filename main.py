@@ -18,6 +18,8 @@ REVIEW = (
 
 
 def main():
+    if not 1 <= len(REVIEW) <= 140:
+        raise ValueError(f"review must be 1-140 characters, got {len(REVIEW)}")
     out_dir = "/output"
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
